@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Common issues and solutions for the Grafana Dynamic Search Panel.
 
 ## No Results Found
