@@ -1,5 +1,3 @@
-# Architecture
-
 Technical overview of the Grafana Dynamic Search Panel plugin.
 
 ## Overview
