@@ -1,5 +1,3 @@
-# Roadmap
-
 This page outlines planned features and the release timeline for Grafana Dynamic Search Panel.
 
 ## v1.3.0 (Planned)
